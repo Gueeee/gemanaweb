@@ -1,0 +1,26 @@
+.admin-container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+.admin-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.admin-header h1 { color: #1c1c1c; }
+.btn-logout { background-color: #dc2626; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+.admin-content { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.form-section { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
+.form-section h2 { color: #ff8826; margin-bottom: 20px; }
+.form-group { margin-bottom: 15px; }
+.form-group label { display: block; margin-bottom: 5px; font-weight: 600; }
+.form-group input, .form-group textarea { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; font-family: inherit; }
+.form-actions { display: flex; gap: 10px; }
+.btn-submit { background-color: #ff8826; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; flex: 1; }
+.btn-submit:hover { background-color: #e67e1f; }
+.btn-cancel { background-color: #999; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; flex: 1; }
+.noticias-section { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
+.noticias-section h2 { color: #ff8826; margin-bottom: 20px; }
+.noticias-list { display: flex; flex-direction: column; gap: 15px; }
+.noticia-item { display: flex; justify-content: space-between; align-items: center; padding: 15px; background: #f9f9f9; border-radius: 5px; }
+.noticia-info h3 { margin: 0 0 5px 0; }
+.noticia-info p { margin: 5px 0; color: #666; }
+.noticia-info a { color: #ff8826; text-decoration: none; font-size: 0.9rem; }
+.noticia-actions { display: flex; gap: 10px; }
+.btn-edit { background-color: #3b82f6; color: white; padding: 8px 15px; border: none; border-radius: 5px; cursor: pointer; }
+.btn-delete { background-color: #dc2626; color: white; padding: 8px 15px; border: none; border-radius: 5px; cursor: pointer; }
+.empty-message { text-align: center; color: #999; }
+@media (max-width: 768px) { .admin-content { grid-template-columns: 1fr; } }

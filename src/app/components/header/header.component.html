@@ -1,0 +1,61 @@
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+      <a routerLink="/" style="text-decoration: none;">
+        <div class="logo">
+          <div class="logo-icon"><img src="../../../assets/logo.png" width="50vh"></div>
+          <span class="logo-text">GEMA</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <nav class="nav">
+          <a (click)="scrollTo('home')" class="nav-link">Home</a>
+          <a (click)="scrollTo('noticias')" class="nav-link">Notícias</a>
+          <a (click)="scrollTo('documentos')" class="nav-link">Documentos</a>
+          <a (click)="scrollTo('gremistas')" class="nav-link">Gremistas</a>
+          <a (click)="scrollTo('faq')" class="nav-link">FAQ</a>
+        </nav>
+
+
+      </nav>
+      <div class="actions">
+        <a href="https://forms.gle/Rbx1YM3UjkpXYqxdA" target="_blank" rel="noopener noreferrer" class="btn-ouvidoria">
+          Ouvidoria
+        </a>
+        <button *ngIf="autenticado" (click)="logout()" class="btn-logout">
+          Sair
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- 
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+      <div class="logo">
+        <div class="logo-icon">G</div>
+        <span class="logo-text">GEMA</span>
+      </div>
+
+      <nav class="nav">
+        <nav class="nav">
+          <a (click)="scrollTo('home')" class="nav-link">Home</a>
+          <a (click)="scrollTo('noticias')" class="nav-link">Notícias</a>
+          <a (click)="scrollTo('faq')" class="nav-link">FAQ</a>
+        </nav>
+
+
+      </nav>
+
+      <div class="actions">
+        <a href="https://forms.gle/ouvidoria" target="_blank" rel="noopener noreferrer" class="btn-ouvidoria">
+          Ouvidoria
+        </a>
+        <button *ngIf="autenticado" (click)="logout()" class="btn-logout">
+          Sair
+        </button>
+      </div>
+    </div>
+  </div>
+</header> -->

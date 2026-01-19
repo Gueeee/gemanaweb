@@ -1,0 +1,50 @@
+<div class="admin-container">
+  <div class="admin-header">
+    <h1>Painel Administrativo</h1>
+    <button (click)="logout()" class="btn-logout">Sair</button>
+  </div>
+
+  <div class="admin-content">
+    <div class="form-section">
+      <h2>{{ editandoId ? 'Editar Notícia' : 'Adicionar Notícia' }}</h2>
+      
+      <form (ngSubmit)="adicionarNoticia()">
+        <div class="form-group">
+          <label>Manchete (Título):</label>
+          <input type="text" [(ngModel)]="titulo" name="titulo" placeholder="Ex: Novo evento do GEMA" required>
+        </div>
+
+        <div class="form-group">
+          <label>Link do Instagram:</label>
+          <input type="url" [(ngModel)]="link" name="link" placeholder="https://www.instagram.com/p/..." required>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-submit">{{ editandoId ? 'Atualizar' : 'Adicionar' }}</button>
+          <button type="button" (click)="limparFormulario()" class="btn-cancel">Cancelar</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="noticias-section">
+      <h2>Notícias Publicadas</h2>
+      
+      <div *ngIf="noticias.length > 0; else semNoticias" class="noticias-list">
+        <div *ngFor="let noticia of noticias" class="noticia-item">
+          <div class="noticia-info">
+            <h3>{{ noticia.titulo }}</h3>
+            <a [href]="noticia.link" target="_blank" class="insta-link">Ver no Instagram</a>
+          </div>
+          <div class="noticia-actions">
+            <button (click)="editarNoticia(noticia)" class="btn-edit">Editar</button>
+            <button (click)="deletarNoticia(noticia.id)" class="btn-delete">Deletar</button>
+          </div>
+        </div>
+      </div>
+
+      <ng-template #semNoticias>
+        <p class="empty-message">Nenhuma notícia publicada</p>
+      </ng-template>
+    </div>
+  </div>
+</div>

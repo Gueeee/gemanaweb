@@ -1,0 +1,28 @@
+.header {position: fixed;top: 0;left: 0;right: 0;z-index: 1000;background-color: white;box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);}
+
+.container {max-width: 1200px;margin: 0 auto;padding: 0 20px;}
+
+.header-content {display: flex;align-items: center;justify-content: space-between;padding: 15px 0;}
+
+.logo {display: flex;align-items: center;gap: 10px;text-decoration: none;cursor: pointer;}
+
+.logo-icon {width: 48px;height: 48px;background-color: #ff8826;border-radius: 50%;display: flex;align-items: center;justify-content: center;color: white;font-weight: bold;font-size: 24px;}
+
+.logo-text {font-weight: bold;font-size: 20px;color: #1c1c1c;}
+
+.nav {display: flex;gap: 30px;}
+
+.nav-link {text-decoration: none;color: #1c1c1c;font-weight: 500;transition: color 0.3s; cursor: pointer;}
+
+.nav-link:hover {color: #ff8826;}
+
+.actions {display: flex;gap: 15px;align-items: center;}
+
+.btn-ouvidoria {
+background-color: #ff8826;color: white;border: none;padding: 10px 20px;border-radius: 50px;cursor: pointer;text-decoration: none;font-weight: 500;transition: background-color 0.3s;}
+
+.btn-ouvidoria:hover {background-color: #e67e1f}
+
+.btn-logout {background-color: #dc2626;color: white;border: none;padding: 10px 15px;border-radius: 5px;cursor: pointer;font-weight: 500;transition: background-color 0.3s;}
+.btn-logout:hover {background-color: #b91c1c;}
+@media (max-width: 768px) {.nav {display: none;} .header-content {flex-wrap: wrap;}}

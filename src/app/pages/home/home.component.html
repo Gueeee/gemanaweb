@@ -1,0 +1,63 @@
+<app-hero id="home"></app-hero>
+
+<section class="noticias-section" id="noticias">
+  <div class="container">
+    <h2>Principais <span class="highlight">notícias</span></h2>
+    <div class="divider"></div>
+
+    <div *ngIf="noticias.length > 0; else semNoticias" class="noticias-grid" id="noticias">
+      <a *ngFor="let noticia of noticias" [href]="noticia.link" target="_blank" rel="noopener noreferrer" class="noticia-card">
+        <h3>{{ noticia.titulo }}</h3>
+        <span class="link-hint">Ver no Instagram →</span>
+      </a>
+    </div>
+    <ng-template #semNoticias>
+      <div class="empty-state">
+        <p>Nenhuma notícia publicada ainda</p>
+      </div>
+    </ng-template>
+  </div>
+</section>
+
+<section class="documentos-section" id="documentos">
+  <div class="container">
+    <h2>Documentos <span class="highlight">Públicos</span></h2>
+    <div class="divider"></div>
+
+    <div class="documentos-content">
+      <p>Acesse os documentos oficiais do GEMA no Google Drive</p>
+      <a href="https://drive.google.com/drive/u/0/folders/1k0jTegqJKc8bAn0ho4G8lN5aP8iEIiCk" target="_blank" rel="noopener noreferrer" class="btn-acesso">
+        ACESSE AQUI
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="gremistas-section" id="gremistas">
+  <div class="carousel-horizontal" [style.transform]="'translateX(' + (-carouselIndex * 270) + 'px)'">
+    <div *ngFor="let gremista of gremistas; let i = index" 
+         class="carousel-slide" 
+         [class.active]="i === carouselIndex">
+      <img [src]="gremista.imagem" [alt]="'Gremista ' + gremista.id" class="carousel-img"/>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="faq-section" id="faq">
+  <div class="container">
+    <h2>Perguntas <span class="highlight">Frequentes</span></h2>
+    <div class="divider"></div>
+
+    <div class="faq-container">
+      <div *ngFor="let item of faqItems; let i = index" class="faq-item">
+        <button (click)="toggleFaq(i)" class="faq-pergunta" [class.aberto]="item.aberto">
+          <span>{{ item.pergunta }}</span>
+          <span class="faq-icon">{{ item.aberto ? '−' : '+' }}</span>
+        </button>
+        <div *ngIf="item.aberto" class="faq-resposta">{{ item.resposta }}</div>
+      </div>
+    </div>
+  </div>
+</section>
